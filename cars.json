@@ -1,0 +1,122 @@
+[
+    {
+        "availability": true,
+        "brand": "Hyundai",
+        "color": "Red",
+        "id": 1,
+        "model": "2022",
+        "name": "Elantra",
+        "plate_num": "ABK 315",
+        "rentperday": 500.0
+    },
+    {
+        "availability": true,
+        "brand": "Toyota",
+        "color": "White",
+        "id": 2,
+        "model": "2021",
+        "name": "Corolla",
+        "plate_num": "XYZ 101",
+        "rentperday": 450.0
+    },
+    {
+        "availability": true,
+        "brand": "Honda",
+        "color": "Black",
+        "id": 3,
+        "model": "2020",
+        "name": "Civic",
+        "plate_num": "DEF 202",
+        "rentperday": 480.0
+    },
+    {
+        "availability": true,
+        "brand": "Ford",
+        "color": "Blue",
+        "id": 4,
+        "model": "2019",
+        "name": "Focus",
+        "plate_num": "GHI 303",
+        "rentperday": 430.0
+    },
+    {
+        "availability": true,
+        "brand": "Mazda",
+        "color": "Silver",
+        "id": 5,
+        "model": "2021",
+        "name": "3",
+        "plate_num": "JKL 404",
+        "rentperday": 460.0
+    },
+    {
+        "availability": true,
+        "brand": "Nissan",
+        "color": "Gray",
+        "id": 6,
+        "model": "2020",
+        "name": "Sentra",
+        "plate_num": "MNO 505",
+        "rentperday": 440.0
+    },
+    {
+        "availability": true,
+        "brand": "Kia",
+        "color": "Red",
+        "id": 7,
+        "model": "2022",
+        "name": "Forte",
+        "plate_num": "PQR 606",
+        "rentperday": 455.0
+    },
+    {
+        "availability": true,
+        "brand": "Chevrolet",
+        "color": "Blue",
+        "id": 8,
+        "model": "2019",
+        "name": "Cruze",
+        "plate_num": "STU 707",
+        "rentperday": 420.0
+    },
+    {
+        "availability": true,
+        "brand": "Volkswagen",
+        "color": "White",
+        "id": 9,
+        "model": "2021",
+        "name": "Jetta",
+        "plate_num": "VWX 808",
+        "rentperday": 470.0
+    },
+    {
+        "availability": true,
+        "brand": "Subaru",
+        "color": "Silver",
+        "id": 10,
+        "model": "2020",
+        "name": "Impreza",
+        "plate_num": "YZA 909",
+        "rentperday": 475.0
+    },
+    {
+        "availability": false,
+        "brand": "BMW",
+        "color": "Black",
+        "id": 11,
+        "model": "2022",
+        "name": "320i",
+        "plate_num": "BWM 010",
+        "rentperday": 700.0
+    },
+    {
+        "availability": true,
+        "brand": "Mercedes",
+        "color": "White",
+        "id": 12,
+        "model": "2022",
+        "name": "C200",
+        "plate_num": "MRD 020",
+        "rentperday": 750.0
+    }
+]
